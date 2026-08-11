@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw data is ~40MB and easily re-downloaded from Kaggle -- uncomment to exclude:
+# data/*.txt
+# data/*.pdf
+
+# Random Forest models are large (~20-40MB each); XGBoost models are small.
+# Uncomment if you'd rather regenerate RF models via train_model.py than commit them:
+# models/rf_*.joblib
